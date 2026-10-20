@@ -3,7 +3,7 @@
 Personal site and legal pages for my apps, served by GitHub Pages from `main` (no build step).
 
 - `/` – profile and app list (neutral theme, follows system light/dark: `style.css`)
-- `/yodo/` – You Only Die Once: app page with screenshots and Play Store link (app theme: `yodo/yodo.css` on top of `style.css`)
+- `/yodo/` – You Only Die Once: app page with screenshots, Play Store link and web link (`https://yodo.lhaider.de`) (app theme: `yodo/yodo.css` on top of `style.css`)
 - `/yodo/privacy/` – privacy policy (English)
 - `/yodo/privacy/de/` – Datenschutzerklärung (German)
 
